@@ -35,6 +35,7 @@ General-purpose apps that restyle any room photo, furnished or not, and often re
 - [DecorAI](https://www.decoraihome.com) - Free daily designs with no sign-up, on iOS, Android, and web, covering interiors, exteriors, and gardens.
 - [Decoratly](https://www.decoratly.com) - Photo-to-redesign app with a free first redesign, no sign-up, plus furniture removal and color palette tools.
 - [GenRoom](https://genroom.io) - Redesigns rooms, exteriors, and backyards from a photo with 60+ styles and 4K upscaling.
+- [Klarviz](https://klarviz.app) - Photo-based visualization for rooms, kitchens, and garden or outdoor spaces — upload a photo of the existing space, describe a renovation or redesign, and preview the result. Covers both interior and exterior changes.
 - [Homestyler](https://www.homestyler.com) - Free 3D home design software with floor planning, a large 3D model library, cloud rendering, and AI design credits on paid plans ([pricing](https://www.homestyler.com/pricing)).
 - [Remodel AI](https://www.remodelai.io) - Interior, exterior, virtual staging, floor, paint, and object-removal tools in one app; 3 free designs with no card ([pricing](https://www.remodelai.io/pricing)).
 - [RoomGPT](https://www.roomgpt.io) - One of the earliest photo-to-redesign tools; one free generation, then credit packs instead of a subscription.
